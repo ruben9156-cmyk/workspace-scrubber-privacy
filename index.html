@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy - Workspace Scrubber</title>
+<style>
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.2rem; margin-top: 1.5rem; }
+ul { padding-left: 1.5rem; }
+code { background: #f3f3f3; padding: 0.1rem 0.3rem; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Privacy policy</h1>
+<p><strong>Date:</strong> 30 November 2026. This policy will be updated if this changes.</p>
+<p><strong>Publisher:</strong> PUBLISHER_NAME_PENDING_RUBEN</p>
+<p><strong>Contact email:</strong> moniman.team+support@gmail.com</p>
+<p>Workspace Scrubber does not collect, store elsewhere or send any personal data. Everything it reads stays on your PC.</p>
+
+<h2>What the app reads locally</h2>
+<p>On your PC, the app may read:</p>
+<ul>
+<li>File and folder names</li>
+<li>Full paths, which can include the Windows user name</li>
+<li>File sizes and last-modified times in the folders it knows</li>
+<li>Startup entries (Startup folder shortcuts, current-user and machine Run/RunOnce values, and scheduled task actions) to see whether they point to a missing file</li>
+<li>Process names and command lines of running processes, read locally and then filtered to known coding-agent patterns. Raw command lines are not written into findings or sent anywhere</li>
+<li>File contents only as needed to skip files that look like passwords, keys or tokens, or to mark them for review, and to check Git status before a worktree or checkout can be moved</li>
+</ul>
+<p>It does not search system folders as cleanup sources, and it does not change registry Run keys, scheduled tasks, or other Windows settings. Quarantining a user Startup shortcut does change what runs at logon, and that needs per-item confirmation.</p>
+
+<h2>Where data is stored</h2>
+<p>If you choose to move an item, it is stored in the quarantine folder at <code>%USERPROFILE%\Scrubber</code>. That folder is outside the app package. Uninstalling the app does not delete the quarantine folder.</p>
+<p>The app writes operation logs only as quarantine manifests next to those items on your PC.</p>
+
+<h2>Network</h2>
+<p>The app does not send data over the network. It does not include advertising, analytics or telemetry.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top will be updated.</p>
+</body>
+</html>
